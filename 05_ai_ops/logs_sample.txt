@@ -1,0 +1,6 @@
+2026-06-09T09:10:02Z arc-linux-demo ERROR disk queue length increased on /var/log
+2026-06-09T09:10:10Z arc-linux-demo WARN cpu usage above 90 percent for 5 minutes
+2026-06-09T09:10:22Z arc-linux-demo ERROR app timeout connecting to database
+2026-06-09T09:11:05Z arc-k8s-demo WARN pod hello-hybrid restarted 3 times
+2026-06-09T09:11:42Z arc-k8s-demo ERROR image pull delay from registry
+2026-06-09T09:12:31Z arc-k8s-demo INFO flux reconciliation completed

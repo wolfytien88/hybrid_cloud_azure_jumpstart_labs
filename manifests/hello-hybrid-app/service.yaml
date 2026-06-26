@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: hello-hybrid
+  namespace: hybrid-demo
+spec:
+  selector:
+    app: hello-hybrid
+  ports:
+    - port: 80
+      targetPort: 80
+  type: ClusterIP

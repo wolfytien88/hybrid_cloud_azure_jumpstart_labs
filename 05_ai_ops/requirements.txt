@@ -1,0 +1,7 @@
+pandas
+numpy
+python-dotenv
+openai
+azure-identity
+azure-mgmt-resource
+azure-monitor-query

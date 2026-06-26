@@ -1,0 +1,11 @@
+timestamp,resource,cpu_percent,memory_percent,disk_percent,network_mbps,error_count
+2026-06-09T09:00:00,arc-linux-demo,45,62,70,120,0
+2026-06-09T09:05:00,arc-linux-demo,72,71,72,130,1
+2026-06-09T09:10:00,arc-linux-demo,91,83,75,180,3
+2026-06-09T09:15:00,arc-linux-demo,94,88,77,210,4
+2026-06-09T09:20:00,arc-linux-demo,63,69,78,150,1
+2026-06-09T09:00:00,arc-k8s-demo,38,55,61,98,0
+2026-06-09T09:05:00,arc-k8s-demo,40,59,63,101,0
+2026-06-09T09:10:00,arc-k8s-demo,81,76,66,160,2
+2026-06-09T09:15:00,arc-k8s-demo,87,79,69,175,2
+2026-06-09T09:20:00,arc-k8s-demo,58,65,71,130,0
